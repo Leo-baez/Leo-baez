@@ -9,4 +9,7 @@ My work focuses on solving practical business challenges through custom developm
 
 ### Contact
 
-![Website](https://img.shields.io/website?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fleandro-r-baez%2F&up_message=linkedin&down_message=up&label=linkedin)
+[<img src="./assets/linkedin.png"/>][linkedin]
+
+
+[linkedin]: https://www.linkedin.com/in/leandro-r-baez/
